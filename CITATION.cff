@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Did Beeching Kill Your Town? Britain's Lost Railway Towns, 1955 to 2021"
+type: dataset
+authors:
+  - family-names: Hotham
+    given-names: Tristan
+    orcid: "https://orcid.org/0000-0003-4931-9349"
+    affiliation: "Independent researcher"
+doi: "10.5281/zenodo.23727114"
+url: "https://maps.tristanhotham.com/beeching-cuts/"
+repository-code: "https://github.com/Tristan-Hotham/beeching-cuts"
+license: CC-BY-SA-4.0
+keywords:
+  - "Beeching cuts"
+  - "railway closures"
+  - "railway stations"
+  - "transport infrastructure"
+  - "small towns"
+  - "historical GIS"
+  - "Census 2021"
+  - "household income"
+  - "Great Britain"
+  - "rail reopenings"
